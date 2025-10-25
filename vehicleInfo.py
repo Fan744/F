@@ -3,6 +3,8 @@ import requests
 from bs4 import BeautifulSoup
 from collections import OrderedDict
 
+TOKEN = os.getenv('8369100760:AAEEkuwbZz0eOghLboKeP1qN2l9tJd0OdwE')  # Store in .env for security
+
 app = Flask(__name__)
 # Configure JSON encoding to properly display emojis
 app.config['JSON_AS_ASCII'] = False
